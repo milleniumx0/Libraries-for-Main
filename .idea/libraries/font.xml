@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="font">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/font/fontawesomefx-materialdesignfont-2.0.26-9.1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/font/ikonli-javafx-12.3.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/font/fontawesomefx-commons-9.1.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/font/ikonli-core-12.3.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/font/ikonli-fontawesome5-pack-12.3.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
